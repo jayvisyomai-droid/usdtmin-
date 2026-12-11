@@ -1,0 +1,21 @@
+{
+  "name": "USDT Mining — Cloud Rewards & Ledger",
+  "short_name": "USDT Mining",
+  "description": "Simulated cloud mining sessions, 2X speed boosters, daily check-in streaks, Lucky Spin, and bonus mini games tracked in a Super Coins rewards ledger.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080D12",
+  "theme_color": "#00D69A",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
